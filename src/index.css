@@ -1,0 +1,95 @@
+/* UTILITY */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 1vh;
+}
+
+.p-7 {
+  padding: 6rem;
+}
+
+/* HEADER */
+
+header {
+  background: #13EC5B;
+  padding: 20px;
+}
+
+header img {
+  width: 180px;
+  border-radius: 18px;
+  border: 2px solid black;
+  box-shadow: 4px 3px 12px 3px black;
+}
+
+/* HOMEPAGE */
+
+.img-home {
+  width: 100%;
+}
+
+#margin {
+  margin: auto;
+}
+
+/* INFORMATION PAGE */
+.card-custom {
+  margin-top: 20px;
+  background-color: #91CC9A;
+  border: 1px solid #7c7c7c;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.input-calories {
+  border-radius: 25px;
+  padding: 10px;
+  margin: 1px solid red;
+  max-width: 550px;
+}
+
+.button-calories {
+  border-radius: 25px;
+  padding: 5px 8px;
+}
+
+.container-meal {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-areas:
+    "total total total"
+    "carbs fats protein"
+  ;
+  gap: 60px;
+
+}
+
+.card-info {
+  box-shadow: 2px 2px 6px 1px black;
+  border-radius: 20px;
+  padding: 5%;
+}
+
+.total {
+  grid-area: total;
+}
+
+.carbs {
+  grid-area: carbs;
+}
+
+.fats {
+  grid-area: fats;
+}
+
+.protein {
+  grid-area: protein;
+}
+
+/* FOOTER */
